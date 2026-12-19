@@ -49,6 +49,9 @@ where:
 
 This project uses a simplified 1-DOF free-vibration model. It does not include road disturbances, tire stiffness, unsprung mass, or experimental validation.
 
-## Future Work
+## Conclusions
+The numerical simulation demonstrated how spring stiffness and damping influence the dynamic response of a simplified vehicle suspension system.
 
-A 3D CAD representation using PTC Creo and a more realistic quarter-car model may be developed as future extensions.
+Increasing spring stiffness increases the natural frequency, while increasing damping generally reduces oscillations. However, excessive damping can increase settling time.
+
+The analysis highlights the engineering trade-off between minimizing oscillations and achieving a fast return to equilibrium. Appropriate suspension parameters must therefore be selected according to the desired dynamic response
